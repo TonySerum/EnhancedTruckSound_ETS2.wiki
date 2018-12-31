@@ -22,3 +22,9 @@ La fenetre des "Proprietes" apparaît dans l'onglet "Général", allez directeme
 
 ![screenshot_6](https://user-images.githubusercontent.com/45904163/50560439-16ca5d00-0d01-11e9-8dc1-7425b721ae8a.png)
 
+
+
+## Etape 2
+
+> Objectif: Nous devons transformer le contenu du mods/plugins à télécharger [ici](https://github.com/TonySerum/EnhancedTruckSound_ETS2/archive/master.zip)
+
