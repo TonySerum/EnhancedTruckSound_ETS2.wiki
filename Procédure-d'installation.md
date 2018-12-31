@@ -18,7 +18,7 @@ Pour la version Steam, ouvrez votre bibliothèque de jeu puis faites un clique d
 ![screenshot_5](https://user-images.githubusercontent.com/45904163/50560440-16ca5d00-0d01-11e9-9302-df08b61353fd.png)
 
 
-
+La fenetre des "Proprietes" apparaît dans l'onglet "Général", allez directement dans l'onglet "Fichiers Locaux" puis "Parcourir les fichiers locaux ..." enfin, un dossier apparaît avec tous les fichiers nécessaires au fonctionnement du Jeu
 
 ![screenshot_6](https://user-images.githubusercontent.com/45904163/50560439-16ca5d00-0d01-11e9-8dc1-7425b721ae8a.png)
 
