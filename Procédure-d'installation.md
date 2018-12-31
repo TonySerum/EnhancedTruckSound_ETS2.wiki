@@ -3,9 +3,22 @@
 > Pour commencer, il va falloir trouver les fichiers de notre jeu "Euro Truck Simulator 2".
 Car deux cas peuvent se présenter, si vous acheter la version Officiel/Boite/Site ou la version Steam
 
-
-## 1ère Solution :
+## Etape 1
+### 1ère Solution :
 
 Nous devons trouver notre raccourci sur notre bureau et faire clique droit pour accéder à l'option "Ouvrir l'emplacement du Fichier"
 
 ![screenshot_4](https://user-images.githubusercontent.com/45904163/50560188-7ffca100-0cfe-11e9-8141-3ddf05d10af1.png)
+
+
+### 2ème Solution :
+
+Pour la version Steam, ouvrez votre bibliothèque de jeu puis faites un clique droit sur "Euro Truck Simulator 2" ensuite "Propriétés"
+
+![screenshot_5](https://user-images.githubusercontent.com/45904163/50560440-16ca5d00-0d01-11e9-9302-df08b61353fd.png)
+
+
+
+
+![screenshot_6](https://user-images.githubusercontent.com/45904163/50560439-16ca5d00-0d01-11e9-8dc1-7425b721ae8a.png)
+
