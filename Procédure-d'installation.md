@@ -30,4 +30,8 @@ La fenetre des "Proprietes" apparaît dans l'onglet "Général", allez directeme
 
 ![screenshot_8](https://user-images.githubusercontent.com/45904163/50560608-d79d0b80-0d02-11e9-9eea-e7aef94bb901.png)
 
+Apres avoir ouvert le fichier précédent, vous n'avez plus qu'a glissez-déposer le dossier "bin" de l'archive .zip
 
+![screenshot_4](https://user-images.githubusercontent.com/45904163/50560740-18495480-0d04-11e9-8901-46a62b56ec75.png)
+
+Voilà vous n'avez plus qu'a profiter et redécouvrir les nouveaux sons ajoutés ... Enjoy :D
